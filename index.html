@@ -97,6 +97,43 @@
       margin: 0;
       max-width: 34em;
     }
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .open-app {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--live);
+      text-decoration: none;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--live);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      padding: 12px 20px;
+      border-radius: 999px;
+    }
+    .cta:focus-visible,
+    .open-app:focus-visible {
+      outline: 3px solid var(--ink);
+      outline-offset: 3px;
+    }
+    .cta-note {
+      font-size: 14px;
+      color: var(--muted);
+    }
     section {
       padding: 28px 0;
       border-top: 1px solid var(--line);
@@ -165,7 +202,10 @@
   <div class="wrap">
     <header>
       <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>Live</a>
-      <div class="locale">而家先喺香港</div>
+      <div class="header-right">
+        <div class="locale">而家先喺香港</div>
+        <a class="open-app" href="https://live-hk.fly.dev/">開啟網頁版</a>
+      </div>
     </header>
 
     <main id="top">
@@ -173,6 +213,10 @@
         <p class="kicker">Request &amp; Response</p>
         <h1>想知而家現場點？問緊喺場嘅人。</h1>
         <p class="lede">Live 用 Request 同 Response，幫你攞最即時嘅現場消息。你出問題，現場有人回；資料用照片、位置同拍攝時間對證。</p>
+        <div class="actions">
+          <a class="cta" href="https://live-hk.fly.dev/">開啟香港網頁版</a>
+          <span class="cta-note">官方網頁版，用瀏覽器直接開，唔使下載 App。</span>
+        </div>
       </div>
 
       <section>
@@ -228,13 +272,13 @@
         <p>最終會做出適用於 iOS 同 Android 嘅 App，方便喺手機直接出 Request、喺現場 Response。</p>
         <div class="note">
           <strong>呢頁只係產品介紹。</strong>
-          Live 而家尚未上架 App Store 或 Google Play，亦未開放登記。唔好喺其他地方見到宣稱官方下載、要你交密碼或者個人資料嘅連結。
+          Live 而家尚未上架 App Store 或 Google Play。官方香港網頁版已經開放，可喺瀏覽器使用：<a href="https://live-hk.fly.dev/">https://live-hk.fly.dev/</a>。唔好喺其他地方見到宣稱官方下載、要你交密碼或者個人資料嘅連結。
         </div>
       </section>
     </main>
 
     <footer>
-      <p>本頁係 Live 嘅產品介紹，用繁體中文寫畀香港用戶睇。資料只作說明用途，並非已上架應用程式，亦唔係任何政府、園區或者平台嘅官方網站。</p>
+      <p>本頁係 Live 嘅產品介紹，用繁體中文寫畀香港用戶睇。資料只作說明用途，並非已上架 App Store 或 Google Play 應用程式，亦唔係任何政府、園區或者平台嘅官方網站。官方香港網頁版：<a href="https://live-hk.fly.dev/">https://live-hk.fly.dev/</a></p>
       <p>本頁唔會收集你嘅密碼、電郵或者個人資料。</p>
     </footer>
   </div>
